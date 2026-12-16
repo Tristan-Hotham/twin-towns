@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The 85 English Wikipedia list pages are indexed with revision links in WIKIPEDIA_SOURCES.csv. The extract data/interim/wikipedia_lists.json.gz remains under CC BY-SA 4.0. Other original derived data and the text and figures are CC BY 4.0. Code is MIT. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Who is your town twinned with?
 
 Every twin town and sister city link recorded on Wikidata (property P190, "twinned administrative body"), 29,437 pairs between 19,976 places, drawn as arcs on an interactive world map with a panel for every town: its partners and when each link began. With charts of when twinning happened, how far it reaches, the Cold War, the rise of Japan and China, namesakes, and the links ended after 2022.
